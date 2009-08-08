@@ -1,0 +1,19 @@
+#summary Core Interfaces
+
+  * *Core Interfaces*
+    * [IVisitor]
+    * [IVisitable]
+    * [ISorter]
+    * [ISortable]
+
+  * *Data Structure Specific Interfaces*
+    * [IBag]
+    * [IDeque]
+    * [IHeap]
+    * [IMathematicalMatrix]
+    * [IMatrix]
+    * [IQueue]
+    * [ISearchTree]
+    * [ISet]
+    * [IStack]
+    * [ITree]
