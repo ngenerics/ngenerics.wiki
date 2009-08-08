@@ -1,0 +1,17 @@
+#summary The Association class
+
+{{{
+public class Association<TKey, TValue>
+{
+      // Methods
+      public Association(TKey key, TValue value);
+      public KeyValuePair<TKey, TValue> ToKeyValuePair();
+
+
+      // Properties
+      public TKey Key { get; set; }
+      public TValue Value { get; set; }
+}
+}}}
+
+A class cloning the functionality of the standard !KeyValuePair<TKey, TValue>, but with added setters on the Key and Value properties. 
