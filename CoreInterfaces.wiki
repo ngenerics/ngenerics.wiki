@@ -15,5 +15,4 @@
     * [IQueue]
     * [ISearchTree]
     * [ISet]
-    * [IStack]
     * [ITree]
