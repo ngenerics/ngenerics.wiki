@@ -1,0 +1,32 @@
+#summary Data Structures in NGenerics
+
+*Data Structures Implemented*
+
+  * *General*
+    * [Association]
+    * [Bag]
+    * [Graph]
+    * [HashList]
+    * [Heap]
+    * [ObjectMatrix]
+    * [PascalSet]
+    * [ReadOnlyPropertyList]
+    * [SkipList]
+    * [SortedList]
+
+  * *Mathematical*
+    * [ComplexNumber]
+    * [Matrix]
+    * [Vectors]
+
+  * *Queues*
+    * [CircularQueue]
+    * [Deque]
+    * [PriorityQueue]
+
+  * *Trees*
+    * [BinaryTree]
+    * [BinarySearchTree]
+    * [GeneralTree]
+    * [RedBlackTree]
+    * [SplayTree]
