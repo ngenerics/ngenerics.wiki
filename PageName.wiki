@@ -1,0 +1,33 @@
+#summary Project Members
+#labels Featured
+
+=The Team=
+
+==Riaan Hanekom==
+
+Riaan is an technology consultant living and working in the busy city of Johannesburg, South Africa.  He has experience across the whole Microsoft stack of products, including Biztalk, Sharepoint, ASP.NET, WinForms, SQL, etc.
+Riaan has a Bachelors in B.Sc. Information systems, and working on his Honors, among several other certifications.  
+
+* Links :
+** [http://ienumerable.wordpress.com Riaan's Blog]
+
+==Huseyn Guliyev==
+
+Huseyn is a Software Architect / Senior Analyst / Quant Developer currently working in the city of London and developing financial software solutions. His experience varies from telecom to healthcare software development.
+
+He specializes in developing Object Orientated (OO) architectures and has managed large projects from analysis to coding and testing. His IT skills include a strong knowledge of UML, OOP, C++, C#, .NET, Delphi, PHP, SQL Server, amongst others.
+
+He has a Phd in Mathematics from Cardiff University (UK) and BSc from Baku State University (Azerbaijan).
+
+Huseyn currently lives in London (UK), but originally he is from sunny Baku (Azerbaijan). He is married and a father of one.
+
+==Simon Cropp==
+
+Simon is a .Net consultant working in Australia.  During his career he has worked mostly with large government agencies focusing on enterprise applications.
+
+==Alexander Novosyelov==
+
+Alexander is a .Net Developer working in the city of Tyumen (Russia). He developing architectural and electrical extension applications for Autodesk CAD products.
+He has a Bachelor of Mathematics and Computer Science from Tyumen State University (Russia).  He has experience with Autodesk AutoCAD APIs: ObjectARX (C++) and ObjectARX.NET (C#), begining with Autodesk Revit API (C#). He is interesting in coding standards, code generation , source/code analysis, refactoring,  design patterns and new Microsoft technologies.
+
+Alexander is married and currently awaiting the birth of daughter. :)
