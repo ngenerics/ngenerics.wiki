@@ -10,7 +10,6 @@
     * [Heap]
     * [ObjectMatrix]
     * [PascalSet]
-    * [ReadOnlyPropertyList]
     * [SkipList]
     * [SortedList]
 
