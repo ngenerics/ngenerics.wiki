@@ -1,7 +1,8 @@
 #summary Table of Contents
 #labels Featured
 
-* *Interfaces*
+*_Interfaces_*
+
   * *Core Interfaces*
     * [IVisitor]
     * [IVisitable]
@@ -19,7 +20,8 @@
     * [ISet]
     * [ITree]
 
-* *Data Structures*
+*_Data Structures_*
+
   * *General*
     * [Association]
     * [Bag]
@@ -48,7 +50,8 @@
     * [RedBlackTree]
     * [SplayTree]
 
-* *Algorithms*
+* *_Algorithms_*
+
   * *Sorting Algorithms*
     * [http://en.wikipedia.org/wiki/Bubble_sort Bubble Sort]
     * [http://en.wikipedia.org/wiki/Bucket_sort Bucket Sort]
@@ -67,5 +70,3 @@
     * [Euclid Euclid's Algorithm]
     * [Fibonacci Fibonacci number generation.]
     * [Prim Prim's Minimal Spanning Tree Algorithm]
-
-<wiki:gadget url="http://www.ohloh.net/p/ngenerics/widgets/project_users.xml" height="100" border="0" />
