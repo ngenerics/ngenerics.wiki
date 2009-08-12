@@ -1,4 +1,5 @@
 #summary The Sorted List data structure
+#sidebar TableOfContents
 
 {{{
 public class SortedList<T> : IVisitableCollection<T>, IList<T>
