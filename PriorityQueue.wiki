@@ -1,5 +1,5 @@
 #summary The Priority Queue data structure
-
+#sidebar TableOfContents
 
 [http://groups.google.com/group/ngenerics/web/PriorityQueue.jpg]
 
