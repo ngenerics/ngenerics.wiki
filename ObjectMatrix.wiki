@@ -1,4 +1,5 @@
 #summary The ObjectMatrix data structure
+#sidebar TableOfContents
 
 {{{
 [Serializable]
