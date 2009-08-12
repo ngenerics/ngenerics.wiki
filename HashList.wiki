@@ -1,4 +1,5 @@
 #summary The HashList data structure
+#sidebar TableOfContents
 
 {{{
 public sealed class HashList<TKey, TValue> : VisitableHashtable<TKey, IList<TValue>>
