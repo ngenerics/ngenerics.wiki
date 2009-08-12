@@ -1,4 +1,5 @@
 #summary The Association class
+#sidebar TableOfContents
 
 {{{
 public class Association<TKey, TValue>
