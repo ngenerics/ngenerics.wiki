@@ -1,7 +1,7 @@
 #summary Table of Contents
 #labels Featured
 
-
+* *Core Interfaces*
 
   * *Core Interfaces*
     * [IVisitor]
@@ -50,6 +50,7 @@
     * [RedBlackTree]
     * [SplayTree]
 
+* *Sorting Algorithms*
 
   * *Sorting Algorithms*
     * [http://en.wikipedia.org/wiki/Bubble_sort Bubble Sort]
