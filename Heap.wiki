@@ -1,4 +1,5 @@
 #summary The Heap data structure
+#sidebar TableOfContents
 
 {{{
 [Serializable]
