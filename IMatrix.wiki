@@ -1,4 +1,5 @@
 #summary The IMatrix Interface
+#sidebar TableOfContents
 
 {{{
 public interface IMatrix<T>
