@@ -1,7 +1,26 @@
 #summary Table of Contents
+#labels Featured
 
 
-*Data Structures Implemented*
+
+  * *Core Interfaces*
+    * [IVisitor]
+    * [IVisitable]
+    * [ISorter]
+    * [ISortable]
+
+  * *Data Structure Specific Interfaces*
+    * [IBag]
+    * [IDeque]
+    * [IHeap]
+    * [IMathematicalMatrix]
+    * [IMatrix]
+    * [IQueue]
+    * [ISearchTree]
+    * [ISet]
+    * [ITree]
+
+* *Data Structures Implemented*
 
   * *General*
     * [Association]
@@ -31,5 +50,25 @@
     * [RedBlackTree]
     * [SplayTree]
 
+
+  * *Sorting Algorithms*
+    * [http://en.wikipedia.org/wiki/Bubble_sort Bubble Sort]
+    * [http://en.wikipedia.org/wiki/Bucket_sort Bucket Sort]
+    * [http://en.wikipedia.org/wiki/Cocktail_sort Cocktail Sort]
+    * [http://en.wikipedia.org/wiki/Comb_sort Comb Sort]
+    * [http://en.wikipedia.org/wiki/Gnome_sort Gnome Sort]
+    * [http://en.wikipedia.org/wiki/Heapsort Heap Sort]
+    * [http://en.wikipedia.org/wiki/Insertion_sort Insertion Sort]
+    * [http://en.wikipedia.org/wiki/Merge_sort Merge Sort]
+    * [http://www.cs.ubc.ca/spider/harrison/Java/sorting-demo.html Odd-Even Transport Sort]
+    * [http://en.wikipedia.org/wiki/Quick_sort Quick Sort]
+    * [http://en.wikipedia.org/wiki/Selection_sort Selection Sort]
+
+* *Other Algorithms in NGenerics*
+
+  * [Djikstra Djikstra's Single Source Shortest Path algorithm]
+  * [Euclid Euclid's Algorithm]
+  * [Fibonacci Fibonacci number generation.]
+  * [Prim Prim's Minimal Spanning Tree Algorithm]
 
 <wiki:gadget url="http://www.ohloh.net/p/ngenerics/widgets/project_basic_stats.xml"  height="220" border="1" />
