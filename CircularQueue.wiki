@@ -1,4 +1,5 @@
 #summary The Circular Queue data structure
+#sidebar TableOfContents
 
 {{{
 [Serializable]
