@@ -1,6 +1,7 @@
 #summary Table of Contents
 #labels Featured
 
+----
 *_Interfaces_*
 
   * *Core Interfaces*
@@ -50,7 +51,7 @@
     * [RedBlackTree]
     * [SplayTree]
 
-* *_Algorithms_*
+*_Algorithms_*
 
   * *Sorting Algorithms*
     * [http://en.wikipedia.org/wiki/Bubble_sort Bubble Sort]
@@ -70,3 +71,4 @@
     * [Euclid Euclid's Algorithm]
     * [Fibonacci Fibonacci number generation.]
     * [Prim Prim's Minimal Spanning Tree Algorithm]
+----
