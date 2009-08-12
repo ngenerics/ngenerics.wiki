@@ -1,4 +1,5 @@
 #summary The IVisitable Interface
+#sidebar TableOfContents
 
 {{{
 public interface IVisitable<T>
