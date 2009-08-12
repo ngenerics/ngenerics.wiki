@@ -1,4 +1,5 @@
 #summary The Matrix data structure
+#sidebar TableOfContents
 
 {{{
 [Serializable]
