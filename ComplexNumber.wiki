@@ -1,4 +1,5 @@
 #summary The ComplexNumber class
+#sidebar TableOfContents
 
 {{{
 [Serializable]
