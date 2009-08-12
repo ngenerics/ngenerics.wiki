@@ -1,4 +1,5 @@
 #summary The Binary Search Tree data structure
+#sidebar TableOfContents
 
 {{{
 public class BinarySearchTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
