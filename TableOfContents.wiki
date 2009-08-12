@@ -32,17 +32,14 @@
     * [PascalSet]
     * [SkipList]
     * [SortedList]
-
   * *Mathematical*
     * [ComplexNumber]
     * [Matrix]
     * [Vectors]
-
   * *Queues*
     * [CircularQueue]
     * [Deque]
     * [PriorityQueue]
-
   * *Trees*
     * [BinaryTree]
     * [BinarySearchTree]
@@ -64,7 +61,6 @@
     * [http://www.cs.ubc.ca/spider/harrison/Java/sorting-demo.html Odd-Even Transport Sort]
     * [http://en.wikipedia.org/wiki/Quick_sort Quick Sort]
     * [http://en.wikipedia.org/wiki/Selection_sort Selection Sort]
-
   * *Other Algorithms in NGenerics*
     * [Djikstra Djikstra's Single Source Shortest Path algorithm]
     * [Euclid Euclid's Algorithm]
