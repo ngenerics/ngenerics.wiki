@@ -2,8 +2,7 @@
 #labels Featured
 
 
-*_Interfaces_*
-
+# *_Interfaces_*
   * *Core Interfaces*
     * [IVisitor]
     * [IVisitable]
@@ -19,6 +18,7 @@
     * [ISearchTree]
     * [ISet]
     * [ITree]
+# *_Data Structures_*
   * *General*
     * [Association]
     * [Bag]
