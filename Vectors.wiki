@@ -1,4 +1,5 @@
 #summary The Vector classes
+#sidebar TableOfContents
 
 Vectors are currently provided in three different forms :
   * Vector2D - 2 dimensional vector.
