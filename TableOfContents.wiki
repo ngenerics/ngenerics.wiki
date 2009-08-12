@@ -2,7 +2,6 @@
 #labels Featured
 
 * *Interfaces*
-
   * *Core Interfaces*
     * [IVisitor]
     * [IVisitable]
@@ -21,7 +20,6 @@
     * [ITree]
 
 * *Data Structures*
-
   * *General*
     * [Association]
     * [Bag]
@@ -51,7 +49,6 @@
     * [SplayTree]
 
 * *Algorithms*
-
   * *Sorting Algorithms*
     * [http://en.wikipedia.org/wiki/Bubble_sort Bubble Sort]
     * [http://en.wikipedia.org/wiki/Bucket_sort Bucket Sort]
@@ -66,10 +63,9 @@
     * [http://en.wikipedia.org/wiki/Selection_sort Selection Sort]
 
   * *Other Algorithms in NGenerics*
-
     * [Djikstra Djikstra's Single Source Shortest Path algorithm]
     * [Euclid Euclid's Algorithm]
     * [Fibonacci Fibonacci number generation.]
     * [Prim Prim's Minimal Spanning Tree Algorithm]
 
-<wiki:gadget url="http://www.ohloh.net/p/gwt/widgets/project_cocomo.xml" height="250" border="0" />
+<wiki:gadget url="http://www.ohloh.net/p/ngenerics/widgets/project_users.xml" height="100" border="0" />
