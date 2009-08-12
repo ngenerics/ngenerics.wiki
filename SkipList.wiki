@@ -1,4 +1,5 @@
 #summary The Skip List data structure
+#sidebar TableOfContents
 
 {{{
 public class SkipList<TKey, TValue> : IVisitableDictionary<TKey, TValue>
