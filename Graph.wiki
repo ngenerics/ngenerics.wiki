@@ -1,4 +1,5 @@
 #summary The Graph data structure
+#sidebar TableOfContents
 
 The Graph data structure consists of three parts :
 
