@@ -1,4 +1,5 @@
 #summary The Bag data structure
+#sidebar TableOfContents
 
 {{{
 public class Bag<T> : IVisitableCollection<T>, IBag<T>
