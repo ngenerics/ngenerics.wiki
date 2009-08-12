@@ -3,7 +3,7 @@
 
 = Introduction =
 
-Curve is a Dictionary like structure implemented with [http://msdn.microsoft.com/en-us/library/system.collections.ilist.aspx `IList`] interface instead.
+Curve is a Dictionary like structure implemented with [http://msdn.microsoft.com/en-us/library/system.collections.ilist.aspx IList] interface instead.
 Rather than `KeyvaluePair` this structure uses `Association<Key,Value>` for added flexibility.
 Another benefit that this structure can be `XMLSerialized` in contrast to `Dictionary`.
 
