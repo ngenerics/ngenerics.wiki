@@ -1,4 +1,5 @@
 #summary The Binary Tree data structure
+#sidebar TableOfContents
 
 {{{
 public class BinaryTree<T> : IVisitableCollection<T>, ITree<T>
