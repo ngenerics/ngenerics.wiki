@@ -1,4 +1,5 @@
 #summary The IVisitor Interface
+#sidebar TableOfContents
 
 *IVisitor{{{<T>}}}*
 
