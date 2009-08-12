@@ -1,5 +1,5 @@
 #labels Phase-Implementation,Featured
-F#summary Implementation Details
+=Summary Implementation Details=
 
 The current version is 1.3.  Some of the documentation here is currently outdated  - please bear with us as we find the time to update it.
 
