@@ -1,4 +1,5 @@
 #summary The Splay Tree data structure
+#sidebar TableOfContents
 
 {{{
 [Serializable]
