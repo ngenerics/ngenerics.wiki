@@ -1,4 +1,5 @@
 #summary The PascalSet data structure
+#sidebar TableOfContents
 
 {{{
 public class PascalSet : IVisitableCollection<int>, ISet
