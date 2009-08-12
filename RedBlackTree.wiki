@@ -1,4 +1,5 @@
 #summary The Red Black Tree data structure
+#sidebar TableOfContents
 
 {{{
 public class RedBlackTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
