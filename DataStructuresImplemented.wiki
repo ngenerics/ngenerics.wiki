@@ -1,6 +1,8 @@
 #summary Data Structures in NGenerics
 #labels Featured
 
+#sidebar TableOfContents
+
 *Data Structures Implemented*
 
   * *General*
@@ -30,3 +32,4 @@
     * [GeneralTree]
     * [RedBlackTree]
     * [SplayTree]
+
