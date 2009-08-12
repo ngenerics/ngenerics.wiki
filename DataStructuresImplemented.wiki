@@ -1,4 +1,5 @@
 #summary Data Structures in NGenerics
+#labels Featured
 
 *Data Structures Implemented*
 
