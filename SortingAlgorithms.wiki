@@ -1,4 +1,5 @@
 #summary Sorting Algorithms in NGenerics
+#sidebar TableOfContents
 
   * *Sorting Algorithms*
     * [http://en.wikipedia.org/wiki/Bubble_sort Bubble Sort]
