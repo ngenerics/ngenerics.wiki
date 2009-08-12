@@ -1,0 +1,11 @@
+#summary Curve - Dictionary with twists.
+#sidebar TableOfContents
+
+= Introduction =
+
+Curve is a Dictionary like structure implemented with IList interface instead.
+Rather than KeyvaluePair this structure uses Association<Key,Value> for added flexibility.
+Another benefit that this structure can be XMLSerialized in contrast to Dictionary.
+
+Typical application would be for storing chart curve points, hence the name.
+
