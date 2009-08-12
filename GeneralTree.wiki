@@ -1,4 +1,5 @@
 #summary The General Tree data structure
+#sidebar TableOfContents
 
 {{{
 public class GeneralTree<T> : IVisitableCollection<T>, ITree<T>
