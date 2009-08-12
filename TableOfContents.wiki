@@ -29,6 +29,7 @@
       * [PascalSet]
       * [SkipList]
       * [SortedList]
+      * [Curve]
     * *Mathematical*
       * [ComplexNumber]
       * [Matrix]
