@@ -19,7 +19,6 @@
     * [ISearchTree]
     * [ISet]
     * [ITree]
-*_Data Structures_*
   * *General*
     * [Association]
     * [Bag]
