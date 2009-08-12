@@ -15,6 +15,6 @@ public class Association<TKey, TValue>
 }
 }}}
 
-A class cloning the functionality of the standard !KeyValuePair<TKey, TValue>, but with added setters on the Key and Value properties. 
+A class cloning the functionality of the standard `KeyValuePair<TKey, TValue>`, but with added setters on the Key and Value properties. 
 
-Another benefit of this structure over the 'KeyValuePair' is that it can XMLSerialized, and hence all the structures built on it.
+Another benefit of this structure over the `KeyValuePair` is that it can XMLSerialized, and hence all the structures built on it.
