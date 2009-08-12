@@ -1,4 +1,5 @@
 #summary Other Algorithms in NGenerics
+#sidebar TableOfContents
 
   * [Djikstra Djikstra's Single Source Shortest Path algorithm]
   * [Euclid Euclid's Algorithm]
