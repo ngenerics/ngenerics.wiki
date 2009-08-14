@@ -1,10 +1,10 @@
 #summary Table of Contents
 
-==Documentation==
+==Contents==
   
   * *_General Pages_*
     * [WikiWelcome Welcome]
-    * [VersionHistory]
+    * [VersionHistory Version History]
     * [Team]
     * [KnownIssues Known Issues]
     * [HallOfFame Hall Of Fame]
