@@ -1,7 +1,9 @@
 #summary Table of Contents
 
 ==Documentation==
-
+  
+  * *_General_*
+    * *[VersionHistory]*
   * *_Interfaces_*
     * *Core Interfaces*
       * [IVisitor]
