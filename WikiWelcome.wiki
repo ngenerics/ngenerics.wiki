@@ -1,0 +1,11 @@
+#summary Start Page for Wiki
+#labels Featured
+
+= Introduction =
+
+Welcome to NGenerics Wiki. Here you will find most uptodate documentation on NGenrics project. Feel free to add your comments on bits missing.
+
+
+
+
+[http://code.google.com/p/ngenerics/w/list?can=1&q= Complete wiki list]
