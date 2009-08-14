@@ -72,6 +72,8 @@
       * [Prim Prim's Minimal Spanning Tree Algorithm]
 
 
+[http://code.google.com/p/ngenerics/w/list?can=1&q= Complete wiki list]
+
 ----
 
 <wiki:gadget url="http://www.ohloh.net/p/ngenerics/widgets/project_users.xml" height="100" border="0" />
