@@ -72,7 +72,7 @@
       * [Prim Prim's Minimal Spanning Tree Algorithm]
 
 
-[http://code.google.com/p/ngenerics/w/list?can=1&q= Complete wiki list]
+    [http://code.google.com/p/ngenerics/w/list?can=1&q= Complete wiki list]
 
 ----
 
