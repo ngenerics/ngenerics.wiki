@@ -2,8 +2,14 @@
 
 ==Documentation==
   
-  * *_General_*
-    * *[VersionHistory]*
+  * *_General Pages_*
+    * [WikiWelcome Welcome]
+    * [VersionHistory]
+    * [Team]
+    * [KnownIssues Known Issues]
+    * [HallOfFame Hall Of Fame]
+    * [FAQ]
+    * [NewsArchive News Archive]
   * *_Interfaces_*
     * *Core Interfaces*
       * [IVisitor]
