@@ -70,6 +70,8 @@
       * [Euclid Euclid's Algorithm]
       * [Fibonacci Fibonacci number generation.]
       * [Prim Prim's Minimal Spanning Tree Algorithm]
+
+
 ----
 
 <wiki:gadget url="http://www.ohloh.net/p/ngenerics/widgets/project_users.xml" height="100" border="0" />
