@@ -1,7 +1,6 @@
 #summary News Archive
 
 *News Archive* 
-
 ---
 
 *13 May 2007* New Contributer
@@ -15,7 +14,6 @@ Simon has a Bachelor of Information Technology from the Australian National Univ
 Simon currently lives in Canberra Australia, misses the beach and is happily engaged to Miss Helen.
 
 ---
-
 *23 April 2007* - Development on version 1.3 is underway.  Please [http://www.codeplex.com/NGenerics/WorkItem/List.aspx vote for features] you'd like to see in this release - and propose any not in the list.
 
 ---
