@@ -29,3 +29,7 @@ Alexander is a .Net Developer working in the city of Tyumen (Russia). He develop
 He has a Bachelor of Mathematics and Computer Science from Tyumen State University (Russia).  He has experience with Autodesk AutoCAD APIs: ObjectARX (C++) and ObjectARX.NET (C#), begining with Autodesk Revit API (C#). He is interesting in coding standards, code generation , source/code analysis, refactoring,  design patterns and new Microsoft technologies.
 
 Alexander is married and currently awaiting the birth of daughter. :)
+
+==David Schmitt==
+
+David is a Debian Admin and .Net Developer living and working in Vienna, Austria. He's partner in a small tech company startup at http://dasz.at/. His current interests with NGenerics is the implementation of the Immutable namespace.
