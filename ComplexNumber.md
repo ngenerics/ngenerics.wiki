@@ -1,7 +1,7 @@
-#summary The ComplexNumber class
-#sidebar TableOfContents
+The ComplexNumber class
+-----------------------
 
-{{{
+```c#
 [Serializable]
 public struct ComplexNumber : ICloneable, IEquatable<ComplexNumber>
 {
@@ -43,7 +43,7 @@ public struct ComplexNumber : ICloneable, IEquatable<ComplexNumber>
     public static explicit operator string(ComplexNumber complexNumber);
     public static implicit operator ComplexNumber(double real);	
 }
-}}}
+```
 
 A complex number is a number in the form of a + bi where a and b are real numbers, and i called the "imaginary" number.  The !ComplexNumber class provides a method of representing complex numbers, and performing common operations on them like multiplication, subtraction, and more.
 

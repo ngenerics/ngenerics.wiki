@@ -1,7 +1,7 @@
-#summary The IQueue Interface
+ The IQueue Interface
 #sidebar TableOfContents
 
-{{{
+```c#
 public interface IQueue<T>
 {
     // Methods
@@ -9,9 +9,9 @@ public interface IQueue<T>
     void Enqueue(T item);
     T Peek();
 }
-}}}
+```
 
-The _IQueue{{{<T>}}}_ interface provides the main operations possible on Queues.
+The _IQueue```c#<T>```_ interface provides the main operations possible on Queues.
 
 The _Dequeue_ operation removes an item from the front of the _queue_, while the _Enqueue_ operation adds an item to the back of the _queue_.  
 

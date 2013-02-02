@@ -1,13 +1,13 @@
-#summary The Graph data structure
+ The Graph data structure
 #sidebar TableOfContents
 
 The Graph data structure consists of three parts :
 
-  * A _Vertex{{{<T>}}}_ class that represents a node in the graph.
-  * An _Edge{{{<T>}}}_ class that forms a link between two vertices.
-  * A _Graph{{{<T>}}}_ class that represents the collection of edges and vertices. 
+  * A _Vertex```c#<T>```_ class that represents a node in the graph.
+  * An _Edge```c#<T>```_ class that forms a link between two vertices.
+  * A _Graph```c#<T>```_ class that represents the collection of edges and vertices. 
 
-{{{
+```c#
 public class Vertex<T>
 {
       // Methods
@@ -25,11 +25,11 @@ public class Vertex<T>
       public int IncidentEdgesCount { get; }
       // ...
 }
-}}}
+```
 
-The _Vertex{{{<T>}}}_ class represents a node in the graph. It keeps a list of edges (added by the graph) emanating from it (directed to the other vertex), and incident edges. These lists can be accessed by the _!EmanatingEdges_ and _!IncidentEdges_ properties. A data item is associated with the vertex to{ differentiate it from other vertices.
+The _Vertex```c#<T>```_ class represents a node in the graph. It keeps a list of edges (added by the graph) emanating from it (directed to the other vertex), and incident edges. These lists can be accessed by the _!EmanatingEdges_ and _!IncidentEdges_ properties. A data item is associated with the vertex to{ differentiate it from other vertices.
 
-{{{
+```c#
 public class Edge<T>
 {
       // Methods
@@ -44,11 +44,11 @@ public class Edge<T>
       public object Tag { get; set; }
       // ...
 }
-}}}
+```
 
-The _Edge{{{<T>}}}_ class represents an edge between two vertices in a graph, which can be either directed or undirected depending on the graph type. Edges can be weighted, i.e., a value can be assigned to an edge to represent its payload or distance between the two vertices. The _!GetPartnerVertex_ method, given a vertex contained in the edge, returns the other vertex in the relationship.
+The _Edge```c#<T>```_ class represents an edge between two vertices in a graph, which can be either directed or undirected depending on the graph type. Edges can be weighted, i.e., a value can be assigned to an edge to represent its payload or distance between the two vertices. The _!GetPartnerVertex_ method, given a vertex contained in the edge, returns the other vertex in the relationship.
 
-{{{
+```c#
 [Serializable]
 public class Graph<T> : IVisitableCollection<T>
 {    
@@ -88,9 +88,9 @@ public class Graph<T> : IVisitableCollection<T>
     public ICollection<Vertex<T>> Vertices { get; }
     // ...
 }
-}}}
+```
 
-The _Graph{{{<T>}}}_ class is a container of vertices and edges. All add and remove operations are performed by the graph. The standard add, remove, and get operations are implemented. Also implemented is a _!DepthFirstTraversal_ and a _!BreadthFirstTraversal_ similar to the tree data structures, except that they require a start vertex since a graph has no root.
+The _Graph```c#<T>```_ class is a container of vertices and edges. All add and remove operations are performed by the graph. The standard add, remove, and get operations are implemented. Also implemented is a _!DepthFirstTraversal_ and a _!BreadthFirstTraversal_ similar to the tree data structures, except that they require a start vertex since a graph has no root.
 
 The _!IsStronglyConnected_ and _!IsWeaklyConnected_ tests for connectivity in a graph. Weak connectedness ensures that there is an undirected edge between every vertex in the graph. In other words, all vertices are reachable from every other vertex. Note that for a directed graph, the algorithm represents directed edges as undirected edges. Testing if a graph is strongly connected entails ensuring that each vertex is reachable from every other vertex, and is only available on directed graphs.
 

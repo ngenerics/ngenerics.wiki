@@ -1,4 +1,4 @@
-#summary The Priority Queue data structure
+ The Priority Queue data structure
 #sidebar TableOfContents
 
 [http://groups.google.com/group/ngenerics/web/PriorityQueue.jpg]
@@ -6,7 +6,7 @@
 _A Priority Queue and it's major operations._
 
 
-{{{
+```c#
 public sealed class PriorityQueue<T> : IVisitableCollection<T>, IQueue<T>
 {
     // Methods
@@ -30,7 +30,7 @@ public sealed class PriorityQueue<T> : IVisitableCollection<T>, IQueue<T>
     // ...
 }
 
-}}}
+```
 
 A Priority queue is a special type of queue where the item dequeued will always be the smallest (in a Min Priority Queue) or the largest (in a Max Priority Queue) of the items contained in the queue. The underlying representation is implemented using a Min/Max-Heap (depending on the type of Priority queue). The maximum/minimum item in a Heap is always kept in the root, and thus at the front of the queue.
 

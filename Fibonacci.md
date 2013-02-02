@@ -1,4 +1,4 @@
-#summary Fibonacci Number Generation.
+ Fibonacci Number Generation.
 #sidebar TableOfContents
 
 An algorithm for generating sequences (and the ith number) of the Fibonacci sequence.

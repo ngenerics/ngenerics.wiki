@@ -1,7 +1,7 @@
-#summary The ISet Interface
+ The ISet Interface
 #sidebar TableOfContents
 
-{{{
+```c#
 public interface ISet
 {
     // Methods
@@ -15,7 +15,7 @@ public interface ISet
     bool IsSupersetOf(ISet set);
     ISet Union(ISet set);
 }
-}}}
+```
 
 Provides an interface for a Set type data structure.  
 

@@ -1,4 +1,4 @@
-#summary Curve - Dictionary with twists.
+ Curve - Dictionary with twists.
 #sidebar TableOfContents
 
 = Introduction =

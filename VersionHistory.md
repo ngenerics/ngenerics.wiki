@@ -1,4 +1,4 @@
-#summary Version History
+ Version History
 
 ==1.3==
 
@@ -9,7 +9,7 @@
     * SplayTree
     * BaseBinarySearchTree, base class for SplayTree and BinarySearchTree
     * Kruskal's algorithm - thanks to Brandon Turner (turnerb7@msu.edu)
-    * Added additional methods on Priority Queue : Remove(T item), Remove(T item, out int priority), Dequeue(out int priority), !RemoveItemsWithPriority(int priority), !GetPriorityGroup(int priority) and !AddPriorityGroup(IList{{{<T>}}} items, int priority).		  
+    * Added additional methods on Priority Queue : Remove(T item), Remove(T item, out int priority), Dequeue(out int priority), !RemoveItemsWithPriority(int priority), !GetPriorityGroup(int priority) and !AddPriorityGroup(IList```c#<T>``` items, int priority).		  
     * Added Hypotenuse to Math algorithms		  
     * Added the following to the IMatrix : !DeleteRow, !DeleteColumn.
     * ObjectMatrix additions : !DeleteRow, !DeleteColumn.
@@ -22,9 +22,9 @@
 	
   * Changed Stuff:	  
     * Edges and Vertices in a Graph are now stored in a Dictionary, in order to speed up lookups.
-    * Changed Edges and Vertices properties on Graph{{{<T>}}} to return an ICollection object, replacing the Enumerator.
-    * Changed !IncidentEdges and !EmanatingEdges on Vertex{{{<T>}}} to return an IList<Vertex{{{<T>}}}> in the form of a !ReadOnlyCollection<Vertex{{{<T>}}}>.
-    * Removed !IncidentEdgesCount property on Vertex{{{<T>}}} - count can be obtained by using the !IncidentEdges property.
+    * Changed Edges and Vertices properties on Graph```c#<T>``` to return an ICollection object, replacing the Enumerator.
+    * Changed !IncidentEdges and !EmanatingEdges on Vertex```c#<T>``` to return an IList<Vertex```c#<T>```> in the form of a !ReadOnlyCollection<Vertex```c#<T>```>.
+    * Removed !IncidentEdgesCount property on Vertex```c#<T>``` - count can be obtained by using the !IncidentEdges property.
     * Namespace changes for most of the data structures to avoid having them all bundled into one namespace.
     * Matrix moved to a 1-dimensional array implementation.
     * Couple of things fixed for compiling on Mono.
@@ -80,15 +80,15 @@
     * !ReadOnlyPropertyList
 		
   * Changed Stuff :
-    * Graph's !AddVertex(T item) and !AddEdge(Vertex{{{<T>}}} v1, Vertex{{{<T>}}} v2) now return the newly created vertex and edge, respectively.			
+    * Graph's !AddVertex(T item) and !AddEdge(Vertex```c#<T>``` v1, Vertex```c#<T>``` v2) now return the newly created vertex and edge, respectively.			
     * Extracted Interfaces IMathematicalMatrix and IMatrix for Matrix type structures
     * Added !ToKeyValuePair() Method on Association class.
-    * Converted the BinarySearchTree{{{<T>}}} to BinarySearchTree<TKey, TValue> :  It now implements the IVisitableDictionary<TKey, TValue> interface. 
-    * VisitableList{{{<T>}}} and GeneralTree{{{<T>}}} now implements ISortable{{{<T>}}} and ISortable<GeneralTree{{{<T>}}}> respectively.
-    * Methods added to the ISorter{{{<T>}}} and ISortable{{{<T>}}} interfaces to allow sorting with a Comparison{{{<T>}}} delegate.
+    * Converted the BinarySearchTree```c#<T>``` to BinarySearchTree<TKey, TValue> :  It now implements the IVisitableDictionary<TKey, TValue> interface. 
+    * VisitableList```c#<T>``` and GeneralTree```c#<T>``` now implements ISortable```c#<T>``` and ISortable<GeneralTree```c#<T>```> respectively.
+    * Methods added to the ISorter```c#<T>``` and ISortable```c#<T>``` interfaces to allow sorting with a Comparison```c#<T>``` delegate.
     * !InterchangeRows, !InterchangeColumns, !GetRow, !GetColumn, !AddColumn, !AddRow added on IMatrix, Matrix and ObjectMatrix
-    * Added Parent property to GeneralTree{{{<T>}}} so bottom-up paths can be found.
-    * Added Ancestors property to GeneralTree{{{<T>}}} to find any ancestors of the current node up in the tree.
+    * Added Parent property to GeneralTree```c#<T>``` so bottom-up paths can be found.
+    * Added Ancestors property to GeneralTree```c#<T>``` to find any ancestors of the current node up in the tree.
 	  
 
 ==1.1==
@@ -103,7 +103,7 @@
     * Euclid's Algorithm
 			
   * Changed Stuff :
-    * Added !FindNode method to BinaryTree, GeneralTree and the ITree{{{<T>}}} interface.
+    * Added !FindNode method to BinaryTree, GeneralTree and the ITree```c#<T>``` interface.
     * Changed the !IsSymmetric method of the Matrix to not make a transposition of the current matrix.
     * Extracted interface for Matrix : IMatrix
     * Added Methods/Properties to Matrix : !IsSquare, !GetSubMatrix, Clone (Matrix now implements IClonable)
@@ -122,7 +122,7 @@
   * Changed Stuff :
     * Changed PriorityQueue to take a !PriorityQueueType parameter on construction, to specify whether it's a min priority queue or a max priority queue.
     * Split the IVisitable portion from the IVisitableCollection interface, and introduced the IVisitableDictionary interface.
-    * Added a Weight field on the Vertex{{{<T>}}} class to accommodate vertex-weighted graphs.
+    * Added a Weight field on the Vertex```c#<T>``` class to accommodate vertex-weighted graphs.
     * Heap now takes a !HeapType parameter at construction to specify whether it's a !MinHeap or a !MaxHeap.
     * PriorityQueue is now implemented using a !MaxHeap instead of a SortedList.
     * Removed the abstract !VisitableCollection class.  All datastructures now implement the IVisitableCollection interface instead of inheriting from the abstract !VisitableCollection class.  While this does force the implementation  a couple of mundane methods multiple times, I feel that the interface is a much cleaner approach, since I can now "hide" methods through explicit implementation instead of just throwing a !NotSupportedException.

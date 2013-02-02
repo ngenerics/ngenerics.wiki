@@ -1,4 +1,4 @@
-#summary A generic Singleton pattern implementation.
+ A generic Singleton pattern implementation.
 
 = Introduction =
 

@@ -1,7 +1,7 @@
-#summary The Sorted List data structure
+ The Sorted List data structure
 #sidebar TableOfContents
 
-{{{
+```c#
 public class SortedList<T> : IVisitableCollection<T>, IList<T>
 {
       // Methods
@@ -23,9 +23,9 @@ public class SortedList<T> : IVisitableCollection<T>, IList<T>
 
       // ...
 }
-}}}
+```
 
-The _!SortedList{{{<T>}}}_ class performs the same function as the default _!SortedList{{{<TKey, TValue>}}}_ class in the .NET framework, except that it removes two nuances we've found working with that class:
+The _!SortedList```c#<T>```_ class performs the same function as the default _!SortedList```c#<TKey, TValue>```_ class in the .NET framework, except that it removes two nuances we've found working with that class:
 
   * Duplicate items can occur in this !SortedList (they're not allowed in the standard one).
   * Items are sorted by themselves, and no key is needed (the standard !SortedList requires key-value pairs). 

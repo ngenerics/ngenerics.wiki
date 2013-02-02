@@ -1,4 +1,4 @@
-#summary Known Issues - NGenerics 1.3
+ Known Issues - NGenerics 1.3
 #labels Phase-Implementation
 
 =Known Issues - NGenerics 1.3=

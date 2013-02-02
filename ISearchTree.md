@@ -1,14 +1,14 @@
-#summary The ISearchTree Interface
+ The ISearchTree Interface
 #sidebar TableOfContents
 
-{{{
+```c#
 public interface ISearchTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
 {
     // Properties
     KeyValuePair<TKey, TValue> Maximum { get; }
     KeyValuePair<TKey, TValue> Minimum { get; }
 }
-}}}
+```
 
 Provides common operations for search trees.
 

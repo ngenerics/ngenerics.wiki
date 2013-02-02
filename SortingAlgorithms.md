@@ -1,4 +1,4 @@
-#summary Sorting Algorithms in NGenerics
+ Sorting Algorithms in NGenerics
 #sidebar TableOfContents
 
   * *Sorting Algorithms*

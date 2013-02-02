@@ -1,4 +1,4 @@
-#summary Prim's Minimal Spanning Tree Algorithm
+ Prim's Minimal Spanning Tree Algorithm
 #sidebar TableOfContents
 
 Prim's algorithm solves the problem of finding the minimal spanning tree for a graph.

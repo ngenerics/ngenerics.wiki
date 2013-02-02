@@ -1,9 +1,9 @@
-#summary The IVisitor Interface
+ The IVisitor Interface
 #sidebar TableOfContents
 
-*IVisitor{{{<T>}}}*
+*IVisitor```c#<T>```*
 
-{{{
+```c#
 public interface IVisitor<T>
 {
       // Methods
@@ -12,7 +12,7 @@ public interface IVisitor<T>
       // Properties
       bool HasCompleted { get; }
 }
-}}}
+```
 
 Visitors implementing [IVisitor IVisitor<T>] can be used to visit all kinds of collections, being indifferent from the internal structure of the data structure visiting. It provides two methods:
 

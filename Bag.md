@@ -1,7 +1,7 @@
-#summary The Bag data structure
-#sidebar TableOfContents
+The Bag data structure
+----------------------
 
-{{{
+```c#
 public class Bag<T> : IVisitableCollection<T>, IBag<T>
 {
       // Methods      
@@ -24,7 +24,7 @@ public class Bag<T> : IVisitableCollection<T>, IBag<T>
       public int this[T item] { get; }
       // ....     
 } 
-}}}
+```
 
 A _Bag_ is a data structure containing any amount of elements. It differs from a set in that it allows multiple instances of items to be contained in the collection, and is thus more geared towards "counting" items. The _Bag_ data structure contained in this library is implemented by using a _Dictionary{<T, int>_ data structure, keeping a reference to the number of items contained in the _Bag_.
 

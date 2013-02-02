@@ -1,7 +1,7 @@
-#summary The IMatrix Interface
+ The IMatrix Interface
 #sidebar TableOfContents
 
-{{{
+```c#
 public interface IMatrix<T>
 {
     // Methods
@@ -24,7 +24,7 @@ public interface IMatrix<T>
     T this[int i, int j] { get; set; }
     int Rows { get; }
 }
-}}}
+```
 
 Provides common operations for a matrix (2-D) type data structure.
 

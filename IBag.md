@@ -1,7 +1,7 @@
-#summary The IBag Interface
+ The IBag Interface
 #sidebar TableOfContents
 
-{{{
+```c#
 public interface IBag<T>
 {
     // Methods
@@ -15,7 +15,7 @@ public interface IBag<T>
     // Properties
     int this[T item] { get; }
 }
-}}}
+```
 
 An interface used by the Bag data structure.  A bag is a collection of items, where multiples can occur.  It corresponds to the mathematical notation of a bag, and supports the mathematical operations _Difference_, _Intersection_ and _Union_.
 

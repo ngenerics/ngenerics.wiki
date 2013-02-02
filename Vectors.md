@@ -1,4 +1,4 @@
-#summary The Vector classes
+ The Vector classes
 #sidebar TableOfContents
 
 Vectors are currently provided in three different forms :
@@ -9,7 +9,7 @@ Vectors are currently provided in three different forms :
 
 *Sample class definition of a vector*
 
-{{{
+```c#
 public class Vector2D : VectorBase<double>
 {    
     // Methods
@@ -50,7 +50,7 @@ public class Vector2D : VectorBase<double>
     public static Vector2D ZeroVector { get; }
     // ...	
 }
-}}}
+```
 
 
 For more information on vectors, see [http://simple.wikipedia.org/wiki/Vector Wikipedia].

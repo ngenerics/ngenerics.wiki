@@ -1,4 +1,4 @@
-#summary Public projects using NGenerics
+ Public projects using NGenerics
 
 This list is a work in progress.  If you find any others that are not in this list, please let us know.
 

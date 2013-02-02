@@ -1,7 +1,7 @@
-#summary The Binary Search Tree data structure
-#sidebar TableOfContents
+The Binary Search Tree data structure
+-------------------------------------
 
-{{{
+```c#
 public class BinarySearchTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
 {    
     // Methods
@@ -35,8 +35,8 @@ public class BinarySearchTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
     
     // ...
 }
-}}}
+```
 
 A _Binary Search tree_ is a search data structure that takes the form of a _Binary Tree_. It's inner workings are simple : items less than the parent node are placed in the left subtree, and items larger in the right subtree. This allows for quick searching of items by eliminating more items on each level.  One of it's worst cases, however, is adding items in sequential order - O(n) comparisons are necessary in the worst case.  However, because of it's simplicity it's a suitable search data structure for cases where the input will be randomized.  Where randomized data can not be ensured, the use of a balanced search tree (like a _[RedBlackTree Red Black Tree]_)  is recommended.
 
-[http://en.wikipedia.org/wiki/Binary_Search_Trees More Information]
+[More Information](http://en.wikipedia.org/wiki/Binary_Search_Trees)

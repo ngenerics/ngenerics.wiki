@@ -1,7 +1,7 @@
-#summary The ITree Interface
+ The ITree Interface
 #sidebar TableOfContents
 
-{{{
+```c#
 public interface ITree<T>
 {
     // Methods
@@ -16,7 +16,7 @@ public interface ITree<T>
     int Height { get; }
     bool IsLeafNode { get; }
 }
-}}}
+```
 
 A recursive definition for a tree-like data structure.  Note that some tree-like data structures (like the [RedBlackTree]) do not implement this interface since the tree structure should be hidden from the developer as to not be manipulated externally.
 

@@ -1,9 +1,9 @@
-#summary The IMathematicalMatrix Interface
+ The IMathematicalMatrix Interface
 #sidebar TableOfContents
 
 *IMathematicalMatrix*
 
-{{{
+```c#
 public interface IMathematicalMatrix : IMatrix<double>
 {
     // Methods
@@ -25,7 +25,7 @@ public interface IMathematicalMatrix : IMatrix<double>
     bool IsSingular { get; }
     bool IsSymmetric { get; }
 }
-}}}
+```
 
 The IMathematicalMatrix provides an interface for a [http://en.wikipedia.org/wiki/Linear_algebra Linear Algebra] matrix.
 

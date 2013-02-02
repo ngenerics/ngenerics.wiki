@@ -1,7 +1,7 @@
-#summary The Association class
-#sidebar TableOfContents
+The Association class
+---------------------
 
-{{{
+```c#
 public class Association<TKey, TValue>
 {
       // Methods
@@ -13,7 +13,7 @@ public class Association<TKey, TValue>
       public TKey Key { get; set; }
       public TValue Value { get; set; }
 }
-}}}
+```
 
 A class cloning the functionality of the standard `KeyValuePair<TKey, TValue>`, but with added setters on the Key and Value properties. 
 

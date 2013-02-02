@@ -1,7 +1,7 @@
-#summary The Splay Tree data structure
+ The Splay Tree data structure
 #sidebar TableOfContents
 
-{{{
+```c#
 [Serializable]
 public class SplayTree<TKey, TValue> : BinarySearchTreeBase<TKey, TValue>
 {
@@ -15,4 +15,4 @@ public class SplayTree<TKey, TValue> : BinarySearchTreeBase<TKey, TValue>
     public override KeyValuePair<TKey, TValue> Maximum { get; }
     public override KeyValuePair<TKey, TValue> Minimum { get; }
 }
-}}}
+```

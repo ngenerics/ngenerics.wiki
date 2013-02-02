@@ -1,7 +1,7 @@
-#summary The ISortable Interface
+ The ISortable Interface
 #sidebar TableOfContents
 
-{{{
+```c#
 public interface ISortable<T>
 {
     // Methods
@@ -9,7 +9,7 @@ public interface ISortable<T>
     void Sort(ISorter<T> sorter, IComparer<T> comparer);
     void Sort(ISorter<T> sorter, Comparison<T> comparison);
 }
-}}}
+```
 
-The ISortable{{{<T>}}} interface works hand in hand with the [ISorter ISorter<T>] interface, providing collections not implementing IList{{{<T>}}} to be sortable using an ISorter{{{<T>}}} instance.
+The ISortable```c#<T>``` interface works hand in hand with the [ISorter ISorter<T>] interface, providing collections not implementing IList```c#<T>``` to be sortable using an ISorter```c#<T>``` instance.
  

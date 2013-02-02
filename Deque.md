@@ -1,4 +1,4 @@
-#summary A data structure much like a queue, except that you can enqueue and dequeue to both the head and the tail.
+ A data structure much like a queue, except that you can enqueue and dequeue to both the head and the tail.
 
 = Introduction =
 

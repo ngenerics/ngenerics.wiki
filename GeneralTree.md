@@ -1,7 +1,7 @@
-#summary The General Tree data structure
+ The General Tree data structure
 #sidebar TableOfContents
 
-{{{
+```c#
 public class GeneralTree<T> : IVisitableCollection<T>, ITree<T>
 {
       // Methods
@@ -29,9 +29,9 @@ public class GeneralTree<T> : IVisitableCollection<T>, ITree<T>
 
       // ...
 }
-}}}
+```
 
-_General Trees_ is the most generic kind of tree data structure. It allows for any number of child nodes for a given node (including zero nodes, which makes it a leaf node). The _!GeneralTree{{{<T>}}}_ class, like the _BinaryTree{{{<T>}}}_ class, allows for breadth-first traversal and depth-first traversal for _[IVisitor Visitors]_.
+_General Trees_ is the most generic kind of tree data structure. It allows for any number of child nodes for a given node (including zero nodes, which makes it a leaf node). The _!GeneralTree```c#<T>```_ class, like the _BinaryTree```c#<T>```_ class, allows for breadth-first traversal and depth-first traversal for _[IVisitor Visitors]_.
 
 The _!GeneralTree_ is implemented with a list for keeping track of children (also of type _!GeneralTree_). The _Height_ property works similar to the _binary tree_'s _Height_ property - it recursively counts the number of levels down the tree.
 

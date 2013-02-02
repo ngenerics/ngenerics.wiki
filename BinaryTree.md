@@ -1,7 +1,7 @@
-#summary The Binary Tree data structure
+ The Binary Tree data structure
 #sidebar TableOfContents
 
-{{{
+```c#
 public class BinaryTree<T> : IVisitableCollection<T>, ITree<T>
 {
       // Methods
@@ -27,9 +27,9 @@ public class BinaryTree<T> : IVisitableCollection<T>, ITree<T>
       
       // ...
 }
-}}}
+```
 
-A binary tree is a special kind of tree where each node in the tree has a maximum of two child nodes. The _!BinaryTree{{{<T>}}}_ class contains pointers to a maximum of two child nodes. The _!BreadthFirstTraversal_ and _!DepthFirstTraversal_ methods provide the specified access to given Visitors. Depth-first traversal can be done in three ways: in-order, post-order, or pre-order, where in-order is only applicable to binary trees.
+A binary tree is a special kind of tree where each node in the tree has a maximum of two child nodes. The _!BinaryTree```c#<T>```_ class contains pointers to a maximum of two child nodes. The _!BreadthFirstTraversal_ and _!DepthFirstTraversal_ methods provide the specified access to given Visitors. Depth-first traversal can be done in three ways: in-order, post-order, or pre-order, where in-order is only applicable to binary trees.
 
 The _Height_ property works by recursively counting the number of levels in this binary tree and below. Since each child of a _!BinaryTree_ is a _!BinaryTree_ itself, each child has its own height. 
 

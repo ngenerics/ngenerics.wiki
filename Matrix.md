@@ -1,7 +1,7 @@
-#summary The Matrix data structure
+ The Matrix data structure
 #sidebar TableOfContents
 
-{{{
+```c#
 [Serializable]
 public class Matrix : ObjectMatrix<double>, ICloneable, IMathematicalMatrix, IEquatable<IMathematicalMatrix>
 {
@@ -44,7 +44,7 @@ public class Matrix : ObjectMatrix<double>, ICloneable, IMathematicalMatrix, IEq
     public double Trace { get; }
     // ...
 }
-}}}
+```
 
 The _Matrix_ class corresponds to the Linear Algebra notation of a _Matrix_. It implements simple operations like _Plus_, _Times_, _Minus_, and _!IsSymmetric_, as well as some of the more advanced concepts like norms, trace, determinants, etc.
 

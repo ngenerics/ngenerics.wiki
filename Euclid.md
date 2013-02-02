@@ -1,4 +1,4 @@
-#summary Euclid's algorithm
+ Euclid's algorithm
 #sidebar TableOfContents
 
 Euclid's algorithm is an algorithm used to determine the greatest common divisor (GCD) of two integers.
