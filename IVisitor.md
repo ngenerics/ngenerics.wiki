@@ -1,7 +1,7 @@
 The IVisitor Interface
 ----------------------
 
-*IVisitor```c#<T>```*
+*IVisitor<T>*
 
 ```c#
 public interface IVisitor<T>

@@ -11,5 +11,5 @@ public interface ISortable<T>
 }
 ```
 
-The ISortable```c#<T>``` interface works hand in hand with the [ISorter ISorter<T>] interface, providing collections not implementing IList```c#<T>``` to be sortable using an ISorter```c#<T>``` instance.
+The ISortable<T> interface works hand in hand with the [ISorter ISorter<T>] interface, providing collections not implementing IList<T> to be sortable using an ISorter<T> instance.
  
