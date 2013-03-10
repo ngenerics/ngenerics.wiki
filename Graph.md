@@ -1,5 +1,5 @@
- The Graph data structure
-#sidebar TableOfContents
+The Graph data structure
+------------------------
 
 The Graph data structure consists of three parts :
 
@@ -94,4 +94,4 @@ The _Graph```c#<T>```_ class is a container of vertices and edges. All add and r
 
 The _!IsStronglyConnected_ and _!IsWeaklyConnected_ tests for connectivity in a graph. Weak connectedness ensures that there is an undirected edge between every vertex in the graph. In other words, all vertices are reachable from every other vertex. Note that for a directed graph, the algorithm represents directed edges as undirected edges. Testing if a graph is strongly connected entails ensuring that each vertex is reachable from every other vertex, and is only available on directed graphs.
 
-[http://en.wikipedia.org/wiki/Graph_%28data_structure%29 More information on Graphs]
+[[More information on Graphs|http://en.wikipedia.org/wiki/Graph_%28data_structure%29]]

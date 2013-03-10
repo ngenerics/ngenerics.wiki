@@ -1,5 +1,5 @@
- The Red Black Tree data structure
-#sidebar TableOfContents
+The Red Black Tree data structure
+---------------------------------
 
 ```c#
 public class RedBlackTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
@@ -33,6 +33,6 @@ The Red Black Tree is a self-balancing binary search tree. What this means, esse
 
 The Red Black Tree implemented in NGenerics implements the IDictionary```c#<TKey, TValue>``` interface.
 
-The insertion and removal algorithms were adapted from [http://eternallyconfuzzled.com/tuts/datastructures/jsw_tut_rbtree.aspx Julienne Walker's (Eternally confuzzled) algorithms] - if you want to learn about Red Black Trees, look there first.
+The insertion and removal algorithms were adapted from [[Julienne Walker's (Eternally confuzzled) algorithms|http://eternallyconfuzzled.com/tuts/datastructures/jsw_tut_rbtree.aspx]] - if you want to learn about Red Black Trees, look there first.
 
-[http://en.wikipedia.org/wiki/Red_black_tree More information on Red Black trees]
+[More information on Red Black trees|http://en.wikipedia.org/wiki/Red_black_tree]]

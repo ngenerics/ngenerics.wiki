@@ -1,5 +1,5 @@
- The Vector classes
-#sidebar TableOfContents
+The Vector classes
+------------------
 
 Vectors are currently provided in three different forms :
   * Vector2D - 2 dimensional vector.
@@ -53,4 +53,4 @@ public class Vector2D : VectorBase<double>
 ```
 
 
-For more information on vectors, see [http://simple.wikipedia.org/wiki/Vector Wikipedia].
+For more information on vectors, see [[Wikipedia|http://simple.wikipedia.org/wiki/Vector]].

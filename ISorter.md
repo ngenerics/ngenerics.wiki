@@ -1,5 +1,5 @@
- The ISorter Interface
-#sidebar TableOfContents
+The ISorter Interface
+---------------------
 
 ```c#
 public interface ISorter<T>

@@ -1,5 +1,5 @@
- The Skip List data structure
-#sidebar TableOfContents
+The Skip List data structure
+----------------------------
 
 ```c#
 public class SkipList<TKey, TValue> : IVisitableDictionary<TKey, TValue>
@@ -27,11 +27,11 @@ public class SkipList<TKey, TValue> : IVisitableDictionary<TKey, TValue>
 } 
 ```
 
-A _!SkipList_ is an ingenious data structure, first proposed by William Pugh in 1990.  You can find his original paper [ftp://ftp.cs.umd.edu/pub/skipLists/skiplists.pdf here]. The crux of a 
+A _!SkipList_ is an ingenious data structure, first proposed by William Pugh in 1990.  You can find his original paper [[here|ftp://ftp.cs.umd.edu/pub/skipLists/skiplists.pdf]]. The crux of a 
 _!SkipList_ is that items get duplicated on different levels of linked lists, the level (almost) randomly selected. It allows for quick searching for an item by "skipping" over several list items as opposed to a normal linked list where comparisons would be sequential.
 
-_Skip lists_ are usually implemented in one of two ways, using either several _linked lists_, or a _matrix_ structure (like a 2D _linked list_).  The _!SkipList_ implemented here is implemented using the matrix style, and is based on the excellent work done by [http://www.codeproject.com/csharp/SkipList1.asp Leslie Stanford] and [http://www.codersource.net/csharp_skip_list.aspx ger].  It implements the _```c#IDictionary<TKey, TValue>```_ interface, and thus can be used like the standard _```c#Dictionary<TKey, TValue>```_ class in the framework.
+_Skip lists_ are usually implemented in one of two ways, using either several _linked lists_, or a _matrix_ structure (like a 2D _linked list_).  The _!SkipList_ implemented here is implemented using the matrix style, and is based on the excellent work done by [[Leslie Stanford|http://www.codeproject.com/csharp/SkipList1.asp]] and [[ger|http://www.codersource.net/csharp_skip_list.aspx]].  It implements the _```c#IDictionary<TKey, TValue>```_ interface, and thus can be used like the standard _```c#Dictionary<TKey, TValue>```_ class in the framework.
 
 Just note that while the performance is excellent, the duplication of items can cause that you run out of memory very quickly, especially if the maximum number of levels are high.
 
-[http://en.wikipedia.org/wiki/Skip_list More information on Skip Lists]
+[[More information on Skip Lists|http://en.wikipedia.org/wiki/Skip_list]]

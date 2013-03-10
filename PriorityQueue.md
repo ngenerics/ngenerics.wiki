@@ -1,7 +1,5 @@
- The Priority Queue data structure
-#sidebar TableOfContents
-
-[http://groups.google.com/group/ngenerics/web/PriorityQueue.jpg]
+The Priority Queue data structure
+---------------------------------
 
 _A Priority Queue and it's major operations._
 
@@ -36,4 +34,4 @@ A Priority queue is a special type of queue where the item dequeued will always 
 
 Also available are methods to increase priorities and decrease priorities by specific amounts - this doesn't affect the ordering of the items, since all items are affected by the operation.
 
-[http://en.wikipedia.org/wiki/Priority_queues More Information on Priority Queues]
+[[More Information on Priority Queues|http://en.wikipedia.org/wiki/Priority_queues]]

@@ -1,5 +1,5 @@
- The Splay Tree data structure
-#sidebar TableOfContents
+The Splay Tree data structure
+-----------------------------
 
 ```c#
 [Serializable]

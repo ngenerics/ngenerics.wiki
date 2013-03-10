@@ -1,5 +1,5 @@
- The Sorted List data structure
-#sidebar TableOfContents
+The Sorted List data structure
+------------------------------
 
 ```c#
 public class SortedList<T> : IVisitableCollection<T>, IList<T>
@@ -29,3 +29,4 @@ The _!SortedList```c#<T>```_ class performs the same function as the default _!S
 
   * Duplicate items can occur in this !SortedList (they're not allowed in the standard one).
   * Items are sorted by themselves, and no key is needed (the standard !SortedList requires key-value pairs). 
+  

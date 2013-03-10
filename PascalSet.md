@@ -1,5 +1,5 @@
- The PascalSet data structure
-#sidebar TableOfContents
+The PascalSet data structure
+----------------------------
 
 ```c#
 public class PascalSet : IVisitableCollection<int>, ISet
@@ -36,4 +36,4 @@ public class PascalSet : IVisitableCollection<int>, ISet
 
 A _!PascalSet_ (so called because it implements a set not unlike the _Set_ class used in Pascal) corresponds to the mathematical notation of a set, where items in some finite universe can be contained in the collection. The _!PascalSet_ class implements simple operations like checking subsets, supersets, unions, and differences between sets.
 
-[http://en.wikipedia.org/wiki/Set_%28computer_science%29 More information on Sets]
+[[More information on Sets|http://en.wikipedia.org/wiki/Set_%28computer_science%29]]

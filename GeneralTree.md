@@ -1,5 +1,5 @@
- The General Tree data structure
-#sidebar TableOfContents
+The General Tree data structure
+-------------------------------
 
 ```c#
 public class GeneralTree<T> : IVisitableCollection<T>, ITree<T>
@@ -35,4 +35,4 @@ _General Trees_ is the most generic kind of tree data structure. It allows for a
 
 The _!GeneralTree_ is implemented with a list for keeping track of children (also of type _!GeneralTree_). The _Height_ property works similar to the _binary tree_'s _Height_ property - it recursively counts the number of levels down the tree.
 
-[http://en.wikipedia.org/wiki/Tree_data_structure More information on General Trees]
+[[More information on General Trees|http://en.wikipedia.org/wiki/Tree_data_structure]]

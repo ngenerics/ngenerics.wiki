@@ -47,4 +47,4 @@ public struct ComplexNumber : ICloneable, IEquatable<ComplexNumber>
 
 A complex number is a number in the form of a + bi where a and b are real numbers, and i called the "imaginary" number.  The !ComplexNumber class provides a method of representing complex numbers, and performing common operations on them like multiplication, subtraction, and more.
 
-See [http://en.wikipedia.org/wiki/Complex_number Wikipedia] for more details.
+See [[Wikipedia|http://en.wikipedia.org/wiki/Complex_number]] for more details.

@@ -1,5 +1,5 @@
- The IMatrix Interface
-#sidebar TableOfContents
+The IMatrix Interface
+---------------------
 
 ```c#
 public interface IMatrix<T>
@@ -28,6 +28,3 @@ public interface IMatrix<T>
 
 Provides common operations for a matrix (2-D) type data structure.
 
- 
-
- 

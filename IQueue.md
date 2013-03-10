@@ -1,5 +1,5 @@
- The IQueue Interface
-#sidebar TableOfContents
+The IQueue Interface
+--------------------
 
 ```c#
 public interface IQueue<T>

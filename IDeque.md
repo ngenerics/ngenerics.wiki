@@ -1,5 +1,5 @@
- The IDeque Interface
-#sidebar TableOfContents
+The IDeque Interface
+--------------------
 
 ```c#
 public interface IDeque<T>
@@ -16,7 +16,7 @@ public interface IDeque<T>
 }
 ```
 
-The _IDeque```c#<T>```_ interface provides common operations and properties for a [Deque] data structure.  The interface members provide adding and removing items from both sides of a queue, and retrieving the item currently at the front or back of the queue.
+The _IDeque```c#<T>```_ interface provides common operations and properties for a [[Deque]] data structure.  The interface members provide adding and removing items from both sides of a queue, and retrieving the item currently at the front or back of the queue.
 
  
 

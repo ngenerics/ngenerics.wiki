@@ -1,5 +1,5 @@
- The ObjectMatrix data structure
-#sidebar TableOfContents
+The ObjectMatrix data structure
+-------------------------------
 
 ```c#
 [Serializable]
@@ -44,3 +44,4 @@ public class ObjectMatrix<T> : IMatrix<T>
 ```
 
 The !ObjectMatrix class is a simple representation of a 2-dimensional array of objects.  It provides some other functionality than a standard jagged array, like resizing the matrix, getting rows and columns individually, and interchanging rows / columns.
+

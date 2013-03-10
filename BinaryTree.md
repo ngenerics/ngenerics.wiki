@@ -1,5 +1,5 @@
- The Binary Tree data structure
-#sidebar TableOfContents
+The Binary Tree data structure
+------------------------------
 
 ```c#
 public class BinaryTree<T> : IVisitableCollection<T>, ITree<T>
@@ -33,4 +33,4 @@ A binary tree is a special kind of tree where each node in the tree has a maximu
 
 The _Height_ property works by recursively counting the number of levels in this binary tree and below. Since each child of a _!BinaryTree_ is a _!BinaryTree_ itself, each child has its own height. 
 
-See [http://en.wikipedia.org/wiki/Binary_Tree Wikipedia] for more information on binary trees.
+See [[Wikipedia|http://en.wikipedia.org/wiki/Binary_Tree]] for more information on binary trees.

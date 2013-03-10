@@ -1,5 +1,5 @@
- The Matrix data structure
-#sidebar TableOfContents
+The Matrix data structure
+-------------------------
 
 ```c#
 [Serializable]
@@ -54,4 +54,4 @@ Decompositions of matrices has been provided as seperate classes.  These include
   * [LUDecomposition]
   * [QRDecomposition]
 
-[http://en.wikipedia.org/wiki/Matrix_%28mathematics%29 More information on Matrices]
+[[More information on Matrices|http://en.wikipedia.org/wiki/Matrix_%28mathematics%29]]

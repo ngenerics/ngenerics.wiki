@@ -1,5 +1,5 @@
- The ISet Interface
-#sidebar TableOfContents
+The ISet Interface
+------------------
 
 ```c#
 public interface ISet
@@ -19,7 +19,8 @@ public interface ISet
 
 Provides an interface for a Set type data structure.  
 
-For more information on sets, see [http://en.wikipedia.org/wiki/Set_%28computer_science%29 Wikipedia].
+For more information on sets, see [[Wikipedia|http://en.wikipedia.org/wiki/Set_%28computer_science%29]].
 
 Data Structures Implementing this interface :
-  * [PascalSet]
+  * [[PascalSet]]
+

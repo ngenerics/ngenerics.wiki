@@ -1,5 +1,5 @@
- The ISearchTree Interface
-#sidebar TableOfContents
+The ISearchTree Interface
+-------------------------
 
 ```c#
 public interface ISearchTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
@@ -14,10 +14,9 @@ Provides common operations for search trees.
 
 Data Structures Implementing this interface :
 
-  * [BinarySearchTree]
-  * [RedBlackTree]
-  * [SplayTree]
+  * [[BinarySearchTree]]
+  * [[RedBlackTree]]
+  * [[SplayTree]]
 
- 
 
  

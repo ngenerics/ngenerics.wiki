@@ -1,5 +1,5 @@
- The IVisitable Interface
-#sidebar TableOfContents
+The IVisitable Interface
+------------------------
 
 ```c#
 public interface IVisitable<T>

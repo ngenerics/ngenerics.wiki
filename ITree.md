@@ -1,5 +1,5 @@
- The ITree Interface
-#sidebar TableOfContents
+The ITree Interface
+-------------------
 
 ```c#
 public interface ITree<T>
@@ -18,8 +18,8 @@ public interface ITree<T>
 }
 ```
 
-A recursive definition for a tree-like data structure.  Note that some tree-like data structures (like the [RedBlackTree]) do not implement this interface since the tree structure should be hidden from the developer as to not be manipulated externally.
+A recursive definition for a tree-like data structure.  Note that some tree-like data structures (like the [[RedBlackTree]]) do not implement this interface since the tree structure should be hidden from the developer as to not be manipulated externally.
 
 Data Structures implementing this interface :
-  * [BinaryTree]
-  * [GeneralTree]
+  * [[BinaryTree]]
+  * [[GeneralTree]]

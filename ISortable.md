@@ -1,5 +1,5 @@
- The ISortable Interface
-#sidebar TableOfContents
+The ISortable Interface
+-----------------------
 
 ```c#
 public interface ISortable<T>

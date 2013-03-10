@@ -1,5 +1,5 @@
- The HashList data structure
-#sidebar TableOfContents
+The HashList data structure
+---------------------------
 
 ```c#
 public sealed class HashList<TKey, TValue> : VisitableHashtable<TKey, IList<TValue>>
@@ -18,7 +18,6 @@ public sealed class HashList<TKey, TValue> : VisitableHashtable<TKey, IList<TVal
 }
 ```
 
-
 A HashList (or multi-dictionary) is a !HashTable than can store multiple value for a specific key. It's built on the standard Dictionary class, and performs the same functions as the ```c#Dictionary<TKey, IList<TValue>> class```, with prettier syntax.
 
-[http://www.codeproject.com/csharp/hashlistarticle.asp More information on Hash Lists]
+[[More information on Hash Lists|http://www.codeproject.com/csharp/hashlistarticle.asp]]

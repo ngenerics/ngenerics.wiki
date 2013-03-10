@@ -1,5 +1,5 @@
- The IMathematicalMatrix Interface
-#sidebar TableOfContents
+The IMathematicalMatrix Interface
+---------------------------------
 
 *IMathematicalMatrix*
 
@@ -27,7 +27,7 @@ public interface IMathematicalMatrix : IMatrix<double>
 }
 ```
 
-The IMathematicalMatrix provides an interface for a [http://en.wikipedia.org/wiki/Linear_algebra Linear Algebra] matrix.
+The IMathematicalMatrix provides an interface for a [[Linear Algebra|http://en.wikipedia.org/wiki/Linear_algebra]] matrix.
 
 The members should provide the following functionality :
   * Adjoint: Calculate the adjoint of the matrix.
@@ -38,7 +38,6 @@ The members should provide the following functionality :
   * Minus: Subtract one matrix from another.
   * Plus: Add one matrix to another.
   * Times: Multiply a matrix either with a constant, or with another matrix.
-  * Transpose: Obtain the [http://en.wikipedia.org/wiki/Transpose transpose] of a matrix.
-  * !IsSymmetric : Test whether a [http://en.wikipedia.org/wiki/Symmetric_matrix matrix is symmetric], or not.
+  * Transpose: Obtain the [[transpose|http://en.wikipedia.org/wiki/Transpose]] of a matrix.
+  * !IsSymmetric : Test whether a [[is symmetric|http://en.wikipedia.org/wiki/Symmetric_matrix matrix]], or not.
 
- 

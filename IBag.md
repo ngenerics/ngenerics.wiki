@@ -1,5 +1,5 @@
- The IBag Interface
-#sidebar TableOfContents
+The IBag Interface
+------------------
 
 ```c#
 public interface IBag<T>
