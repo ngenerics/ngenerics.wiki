@@ -45,4 +45,4 @@ public class ObjectMatrix<T> : IMatrix<T>
 
 The ObjectMatrix class is a simple representation of a 2-dimensional array of objects.  It provides some other functionality than a standard jagged array, like resizing the matrix, getting rows and columns individually, and interchanging rows / columns.
 
-See [[this blog post||http://riaanhanekom.com/blog/2009/07/09/ngenerics-overview-the-objectmatrix/]] for more information.
+See [[this blog post|http://riaanhanekom.com/blog/2009/07/09/ngenerics-overview-the-objectmatrix/]] for more information.
