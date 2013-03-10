@@ -31,7 +31,7 @@ public class RedBlackTree<TKey, TValue> : IVisitableDictionary<TKey, TValue>
 
 The Red Black Tree is a self-balancing binary search tree. What this means, essentially, is that the the length of paths from the root node to child nodes are controlled - so you can't get an extremely long path to one node, and short paths to the others (which degrades search performance).
 
-The Red Black Tree implemented in NGenerics implements the IDictionary```c#<TKey, TValue>``` interface.
+The Red Black Tree implemented in NGenerics implements the IDictionary<TKey, TValue> interface.
 
 The insertion and removal algorithms were adapted from [[Julienne Walker's (Eternally confuzzled) algorithms|http://eternallyconfuzzled.com/tuts/datastructures/jsw_tut_rbtree.aspx]] - if you want to learn about Red Black Trees, look there first.
 
