@@ -46,7 +46,7 @@ public class Matrix : ObjectMatrix<double>, ICloneable, IMathematicalMatrix, IEq
 }
 ```
 
-The _Matrix_ class corresponds to the Linear Algebra notation of a _Matrix_. It implements simple operations like _Plus_, _Times_, _Minus_, and _!IsSymmetric_, as well as some of the more advanced concepts like norms, trace, determinants, etc.
+The _Matrix_ class corresponds to the Linear Algebra notation of a _Matrix_. It implements simple operations like _Plus_, _Times_, _Minus_, and _IsSymmetric_, as well as some of the more advanced concepts like norms, trace, determinants, etc.
 
 From the 1.3 Alpha release of NGenerics, the _Matrix_ class inherits from _ObjectMatrix_, giving it several new features like row and column swapping, etc.
 

@@ -39,5 +39,5 @@ The members should provide the following functionality :
   * Plus: Add one matrix to another.
   * Times: Multiply a matrix either with a constant, or with another matrix.
   * Transpose: Obtain the [[transpose|http://en.wikipedia.org/wiki/Transpose]] of a matrix.
-  * !IsSymmetric : Test whether a [[is symmetric|http://en.wikipedia.org/wiki/Symmetric_matrix matrix]], or not.
+  * IsSymmetric : Test whether a [[is symmetric|http://en.wikipedia.org/wiki/Symmetric_matrix matrix]], or not.
 

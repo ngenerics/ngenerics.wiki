@@ -28,7 +28,7 @@ public class Bag<T> : IVisitableCollection<T>, IBag<T>
 
 A _Bag_ is a data structure containing any amount of elements. It differs from a set in that it allows multiple instances of items to be contained in the collection, and is thus more geared towards "counting" items. The _Bag_ data structure contained in this library is implemented by using a _Dictionary{<T, int>_ data structure, keeping a reference to the number of items contained in the _Bag_.
 
-The _Bag_ class is implemented using a _Dictionary<!KeyType, int>_ object where the object gets hashed with a counter representing the amount of specific items contained in the Bag. The standard operations are implemented:
+The _Bag_ class is implemented using a _Dictionary<KeyType, int>_ object where the object gets hashed with a counter representing the amount of specific items contained in the Bag. The standard operations are implemented:
 
   * _Intersection_ - Returns a _Bag_ containing items contained in both Bags.
   * _Union_ - Returns a _Bag_ with all the items in both Bags.
