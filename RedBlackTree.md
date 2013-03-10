@@ -35,4 +35,4 @@ The Red Black Tree implemented in NGenerics implements the IDictionary<TKey, TVa
 
 The insertion and removal algorithms were adapted from [[Julienne Walker's (Eternally confuzzled) algorithms|http://eternallyconfuzzled.com/tuts/datastructures/jsw_tut_rbtree.aspx]] - if you want to learn about Red Black Trees, look there first.
 
-[More information on Red Black trees|http://en.wikipedia.org/wiki/Red_black_tree]]
+[[More information on Red Black trees|http://en.wikipedia.org/wiki/Red_black_tree]]
