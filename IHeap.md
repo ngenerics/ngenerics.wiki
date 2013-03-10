@@ -15,4 +15,4 @@ public interface IHeap<T>
 
 The _IHeap<T>_ interface provides common operations for a [Heap] data structure.  In a [Heap], the minimum (Min-Heap) or the maximum (Max-Heap) item is always kept in the root.  
 
-The _Add_ method adds a new item to the [Heap], while the _Root_ and _RemoveRoot_ members provide access to the item currently in the root of the [Hea]p.  The _Root_ property is read-only in the sense that it does not modify the _[Heap]_ - similiar to the _Peek_ method on the [[_IQueue<T>_|IQueue]] interface.
+The _Add_ method adds a new item to the [Heap], while the _Root_ and _RemoveRoot_ members provide access to the item currently in the root of the [[Heap]].  The _Root_ property is read-only in the sense that it does not modify the _[Heap]_ - similiar to the _Peek_ method on the _[[IQueue<T>|IQueue]]_ interface.
