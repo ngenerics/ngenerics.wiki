@@ -1,4 +1,5 @@
- Public projects using NGenerics
+Public projects using NGenerics
+-------------------------------
 
 This list is a work in progress.  If you find any others that are not in this list, please let us know.
 
@@ -10,4 +11,4 @@ This list is a work in progress.  If you find any others that are not in this li
   * [[Dark Ages Util|http://code.google.com/p/darkagesutils/]] - A complete set of additions to help with macro'ing and in-game customization within dark ages. 
   * [[InvariantWM|http://code.google.com/p/invariantwm/]] - A small framework designed for invariant image watermarking for C#.
   * [[Accelero|http://accelero.codeplex.com/]] - Call chain logging for .net.
-  * [[Battletastic|http://code.google.com/p/battletastic/] - Game.
+  * [[Battletastic|http://code.google.com/p/battletastic/]] - Game.
