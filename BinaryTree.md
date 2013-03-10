@@ -33,4 +33,4 @@ A binary tree is a special kind of tree where each node in the tree has a maximu
 
 The _Height_ property works by recursively counting the number of levels in this binary tree and below. Since each child of a _BinaryTree_ is a _BinaryTree_ itself, each child has its own height. 
 
-See [[Wikipedia|http://en.wikipedia.org/wiki/Binary_Tree]] for more information on binary trees.
+See [[this blog post|http://riaanhanekom.com/blog/2009/06/30/ngenerics-overview-binary-trees-and-binary-search-trees/]] and [[Wikipedia|http://en.wikipedia.org/wiki/Binary_Tree]] for more information on binary trees.

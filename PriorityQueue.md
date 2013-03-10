@@ -34,4 +34,4 @@ A Priority queue is a special type of queue where the item dequeued will always 
 
 Also available are methods to increase priorities and decrease priorities by specific amounts - this doesn't affect the ordering of the items, since all items are affected by the operation.
 
-[[More Information on Priority Queues|http://en.wikipedia.org/wiki/Priority_queues]]
+See [[this blog post|http://riaanhanekom.com/blog/2009/08/04/ngenerics-overview-the-priority-queue/]] and [[Wikipedia|http://en.wikipedia.org/wiki/Priority_queues]] for more information on Priority Queues.

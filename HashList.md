@@ -20,4 +20,4 @@ public sealed class HashList<TKey, TValue> : VisitableHashtable<TKey, IList<TVal
 
 A HashList (or multi-dictionary) is a HashTable than can store multiple value for a specific key. It's built on the standard Dictionary class, and performs the same functions as the _Dictionary<TKey, IList<TValue>>_ class, with prettier syntax.
 
-[[More information on Hash Lists|http://www.codeproject.com/csharp/hashlistarticle.asp]]
+See [[this blog post|http://riaanhanekom.com/blog/2009/06/15/ngenerics-overview-the-hashlist/]] and [[this article on Hash Lists|http://www.codeproject.com/csharp/hashlistarticle.asp]] for more information.

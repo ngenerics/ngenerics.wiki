@@ -35,4 +35,4 @@ _General Trees_ is the most generic kind of tree data structure. It allows for a
 
 The _GeneralTree_ is implemented with a list for keeping track of children (also of type _GeneralTree_). The _Height_ property works similar to the _binary tree_'s _Height_ property - it recursively counts the number of levels down the tree.
 
-[[More information on General Trees|http://en.wikipedia.org/wiki/Tree_data_structure]]
+See [[this blog post|http://riaanhanekom.com/blog/2009/06/21/ngenerics-overview-generaltree-and-the-visitor-pattern/]] and [[Wikipedia|http://en.wikipedia.org/wiki/Tree_data_structure]] for more information on general trees.
