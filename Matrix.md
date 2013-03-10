@@ -51,7 +51,7 @@ The _Matrix_ class corresponds to the Linear Algebra notation of a _Matrix_. It 
 From the 1.3 Alpha release of NGenerics, the _Matrix_ class inherits from _ObjectMatrix_, giving it several new features like row and column swapping, etc.
 
 Decompositions of matrices has been provided as seperate classes.  These include :
-  * [LUDecomposition]
-  * [QRDecomposition]
+  * [[LUDecomposition]]
+  * [[QRDecomposition]]
 
 [[More information on Matrices|http://en.wikipedia.org/wiki/Matrix_%28mathematics%29]]
