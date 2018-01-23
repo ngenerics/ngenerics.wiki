@@ -4,7 +4,7 @@ Frequently Asked Questions
 FAQ
 ----
 
-The FAQ section is a new section. You can help us add relevant content here by leaving a comment.  
+The FAQ section is a new section. You can help us add relevant content here by leaving a comment.
 
 
 Why doesn't the NGenerics help file have any content?

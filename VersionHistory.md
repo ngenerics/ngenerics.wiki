@@ -1,6 +1,22 @@
 Version History
 ===============
 
+
+1.5.1 (Jan 2018)
+----------------
+  * Changed Stuff:
+    * Included XML documentation in the Nuget package (sorry about that).
+
+1.5.0 (Jan 2018)
+----------------
+
+  * Changed Stuff:
+    * Converted to .NET Standard to support both .NET Core and .NET Framework
+
+  * Fixed stuff:
+    * Issue #31 - bug in Vector2D.CrossProduct calculation
+
+
 1.3
 ---
   * Added Stuff:

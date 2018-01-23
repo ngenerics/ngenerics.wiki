@@ -4,8 +4,7 @@ Project Members
 Riaan Hanekom
 -------------
 
-Riaan is an technology consultant living and working in the busy city of Johannesburg, South Africa.  He has experience across the whole Microsoft stack of products, including Biztalk, Sharepoint, ASP.NET, Windows Forms, Mobile, SQL, etc.
-Riaan has a Honors in B.Sc. Information systems, and is currently working on several other certifications.  Riaan blogs at http://www.riaanhanekom.com/.
+Riaan is an technology consultant living and working in the busy city of Johannesburg, South Africa. Riaan blogs at http://www.riaanhanekom.com/.
 
 Huseyn Guliyev
 -------------
