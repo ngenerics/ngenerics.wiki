@@ -1,6 +1,12 @@
 Version History
 ===============
 
+1.5.2 (Jan 2018)
+----------------
+
+  * Fixed stuff
+    * Vector2D GetHashCode collisions
+    * Tree traversal not existing early when Visitor is done
 
 1.5.1 (Jan 2018)
 ----------------
@@ -26,18 +32,18 @@ Version History
     * SplayTree
     * BaseBinarySearchTree, base class for SplayTree and BinarySearchTree
     * Kruskal's algorithm - thanks to Brandon Turner (turnerb7@msu.edu)
-    * Added additional methods on Priority Queue : Remove(T item), Remove(T item, out int priority), Dequeue(out int priority), RemoveItemsWithPriority(int priority), GetPriorityGroup(int priority) and AddPriorityGroup(IList<T> items, int priority).		  
-    * Added Hypotenuse to Math algorithms		  
+    * Added additional methods on Priority Queue : Remove(T item), Remove(T item, out int priority), Dequeue(out int priority), RemoveItemsWithPriority(int priority), GetPriorityGroup(int priority) and AddPriorityGroup(IList<T> items, int priority).
+    * Added Hypotenuse to Math algorithms
     * Added the following to the IMatrix : DeleteRow, DeleteColumn.
     * ObjectMatrix additions : DeleteRow, DeleteColumn.
-    * IMathematicalMatrix additions : Changed Invert to Inverse, MultiplyRow, MultiplyColumn, Minor, Adjoint and Concatenate. 
+    * IMathematicalMatrix additions : Changed Invert to Inverse, MultiplyRow, MultiplyColumn, Minor, Adjoint and Concatenate.
     * Matrix additions : Minor, Adjoint, Inverse, Concatenate, MultiplyColumn, MultiplyRow, Determinant, Diagonal, Identity, Solve, Trace, FrobeniusNorm, InfinityNorm, OneNorm, Matrix Rank
-    * Added the following Vector related classes : IVector, Vector2D, Vector3D, VectorBase and VectorN.	
-    * Added Matrix decompositions : LUDecomposition, QRDecomposition.		  
+    * Added the following Vector related classes : IVector, Vector2D, Vector3D, VectorBase and VectorN.
+    * Added Matrix decompositions : LUDecomposition, QRDecomposition.
     * New methods on Graph : TopologicalSort  -> Thanks to David Larson for contributing, TopologicalsortTraversal, IsCyclic.
     * ObservableCollections (NGenerics.UI) with collections that implement INotifyCollectionChanged
-	
-  * Changed Stuff:	  
+
+  * Changed Stuff:
     * Edges and Vertices in a Graph are now stored in a Dictionary, in order to speed up lookups.
     * Changed Edges and Vertices properties on Graph<T> to return an ICollection object, replacing the Enumerator.
     * Changed IncidentEdges and EmanatingEdges on Vertex<T> to return an IList<Vertex<T>> in the form of a ReadOnlyCollection<Vertex<T>>.
@@ -53,10 +59,10 @@ Version History
     * Update unit tests for more coverage.
     * Code cleanup : Fix spelling errors, removed redundant code.
     * Changed GetEnumerator() and MoveNext() calls to foreach loops where applicable.
-    * Deleted the EqualityFindingVisitor since it was unused.		
-    * Added NAnt build file that supports targets for both Mono 2.0 and .NET 2.0.	
+    * Deleted the EqualityFindingVisitor since it was unused.
+    * Added NAnt build file that supports targets for both Mono 2.0 and .NET 2.0.
     * NGenerics now compiles and unit tests succeed on Mono.  Differences between the Mono and NGenerics implementation is explained in the "ReadMe.txt" file.
-    * HeapType would be moved from NGenerics.Enumerations to NGenerics 
+    * HeapType would be moved from NGenerics.Enumerations to NGenerics
     * PriorityQueueType would be moved from NGenerics.Enumerations to NGenerics.DataStructures.Queues
     * Values in PriorityQueueType and HeapType renamed to Minimum and Maximum
     * Change the namespace of internal enumerations.
@@ -66,7 +72,7 @@ Version History
     * Create a params version of HashList.Add
     * Added Setter for property Data on GeneralTree.
     * Added DepthFirstTraversal to BinarySearchTreeBase - which will in turn add it to BinarySearchTree, and SplayTree.
-    * Renamed all instances of "Min" and "Max" to "Minimum" and "Maximum" for consistency. 
+    * Renamed all instances of "Min" and "Max" to "Minimum" and "Maximum" for consistency.
     * Default Priority can now be changed in Priority Queue via a property.
     * Performance improvements in ObjectMatrix and Matrix
     * The following now throw a KeyNotFoundException if the key supplied is not found :  SkipList.Item, BinarySearchTree.Item, RedBlackTree.Item, SplayTree.Item
@@ -78,7 +84,7 @@ Version History
     * Fixed bug in SkipList where items on level 0 might not be removed under certain conditions.
     * Priority Queue is now FIFO instead of LIFO
     * Algorithms.Math and Algorithms.Graph changed to Algorithms.MathAlgorithms and Algorithms.GraphAlgorithms to avoid class name clashes.
-		
+
   * Deprecated:
     * IVisitableCollection
     * IVisitable
@@ -96,18 +102,18 @@ Version History
     * RedBlackTree
     * Prim's Minimal Spanning Tree Algorithm
     * ReadOnlyPropertyList
-		
+
   * Changed Stuff :
-    * Graph's AddVertex(T item) and AddEdge(Vertex<T> v1, Vertex<T> v2) now return the newly created vertex and edge, respectively.			
+    * Graph's AddVertex(T item) and AddEdge(Vertex<T> v1, Vertex<T> v2) now return the newly created vertex and edge, respectively.
     * Extracted Interfaces IMathematicalMatrix and IMatrix for Matrix type structures
     * Added ToKeyValuePair() Method on Association class.
-    * Converted the BinarySearchTree<T> to BinarySearchTree<TKey, TValue> :  It now implements the IVisitableDictionary<TKey, TValue> interface. 
+    * Converted the BinarySearchTree<T> to BinarySearchTree<TKey, TValue> :  It now implements the IVisitableDictionary<TKey, TValue> interface.
     * VisitableList<T> and GeneralTree<T> now implements ISortable<T> and ISortable<GeneralTree<T>> respectively.
     * Methods added to the ISorter<T> and ISortable<T> interfaces to allow sorting with a Comparison<T> delegate.
     * InterchangeRows, InterchangeColumns, GetRow, GetColumn, AddColumn, AddRow added on IMatrix, Matrix and ObjectMatrix
     * Added Parent property to GeneralTree<T> so bottom-up paths can be found.
     * Added Ancestors property to GeneralTree<T> to find any ancestors of the current node up in the tree.
-	  
+
 
 1.1
 ---
@@ -116,11 +122,11 @@ Version History
 
     * The default namespace has been changed to NGenerics.
     * The strong name key for signing the assembly has been changed and is no longer distributed with the library.  This means that if you want to compile NGenerics from source, you need to provide your own key (or turn off signing for the assembly).
-	 
+
   * Added Stuff :
     * BinarySearchTree
     * Euclid's Algorithm
-			
+
   * Changed Stuff :
     * Added FindNode method to BinaryTree, GeneralTree and the ITree<T> interface.
     * Changed the IsSymmetric method of the Matrix to not make a transposition of the current matrix.
@@ -133,12 +139,12 @@ Version History
   * Added Stuff :
     * CombSorter
     * CocktailSorter
-    * OddEvenTransportSorter 
-    * ShakerSorter		
+    * OddEvenTransportSorter
+    * ShakerSorter
     * SkipList
     * Djikstra's shortest path algorithm
     * Graph data structure
-	
+
   * Changed Stuff :
     * Changed PriorityQueue to take a PriorityQueueType parameter on construction, to specify whether it's a min priority queue or a max priority queue.
     * Split the IVisitable portion from the IVisitableCollection interface, and introduced the IVisitableDictionary interface.
