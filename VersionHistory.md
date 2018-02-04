@@ -1,6 +1,12 @@
 Version History
 ===============
 
+1.5.3 (Feb 2018)
+----------------
+
+  * Housekeeping
+    * Removed code analysis assembly references for release versions.
+
 1.5.2 (Jan 2018)
 ----------------
 
